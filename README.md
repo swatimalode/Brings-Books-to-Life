@@ -29,6 +29,7 @@ python test_offline.py    # RAG sanity check (no key; first run downloads a smal
 
 python run.py --demo      # scripted 4-turn convo — shows retrieval + memory
 python run.py sherlock -v # interactive chat; -v shows when the character searches the book
+python run.py doraemon -v     # chat with Doraemon, the observatory-keeper automaton
 streamlit run app.py      # the chat UI (with a book uploader)
 ```
 
